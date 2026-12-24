@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy | Game Order Tracker</title><style>
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.6;color:#1b2430}
+header{display:flex;align-items:center;gap:14px;margin-bottom:8px}header img{width:56px;height:56px;border-radius:12px}
+h1{font-size:1.6rem;margin:0}h2{font-size:1.15rem;margin-top:1.8em}nav a{margin-right:16px}footer{margin-top:3em;font-size:.9rem;color:#5b6573}
+</style></head>
+<body><header><img src="logo.png" alt="Game Order Tracker logo"><h1>Privacy policy</h1></header>
+<nav><a href="index.html">Home</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a></nav>
+<p><strong>Effective date:</strong> 24 December 2026</p>
+<p>Game Order Tracker is a personal tool used only by its owner, to read the owner's own Gmail account. It is not offered to anyone else. This policy explains what it does with Google user data.</p>
+<h2>Data it accesses</h2>
+<p>With the read-only Gmail permission (<code>gmail.readonly</code>), the app reads emails sent to the owner by a fixed list of game shops, order platforms and delivery companies. It never sends, changes or deletes email, and does not read other emails.</p>
+<h2>How the data is used</h2>
+<p>From those emails it extracts order numbers, order status, dates, expected shipping or delivery windows, carrier names, tracking numbers, item titles and a short summary of each update. These are used only to show the owner the status of their own orders.</p>
+<h2>Where the data is stored</h2>
+<ul><li>Extracted order details are stored in the owner's private database, hosted by Supabase.</li>
+<li>The Gmail sign-in token is stored on the owner's computer and as an encrypted secret in the owner's private GitHub account, which runs the app on a schedule.</li></ul>
+<h2>Sharing</h2>
+<p>Data is not sold, used for advertising, or shared with anyone, with one exception: the text of shipping-delay and estimate emails is sent to Anthropic's Claude API, which returns the new dates. Anthropic processes it to provide that answer only.</p>
+<p>The app's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>Keeping and deleting data</h2>
+<p>Order details are kept for as long as the owner uses the app. Access to Gmail can be removed at any time at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>. To delete the stored order data, the owner deletes the order tables in the database.</p>
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:donaldbarron83@gmail.com">donaldbarron83@gmail.com</a>.</p>
+<footer>Contact: <a href="mailto:donaldbarron83@gmail.com">donaldbarron83@gmail.com</a></footer></body></html>
